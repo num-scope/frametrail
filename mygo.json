@@ -1,0 +1,17 @@
+{
+  "name": "FrameTrail",
+  "slug": "frametrail",
+  "identifier": "com.numscope.frametrail",
+  "version": "1.0.3",
+  "out": "build",
+  "macos": {
+    "minimumSystemVersion": "13.0",
+    "infoPlist": {
+      "CFBundleDevelopmentRegion": "zh_CN",
+      "CFBundleLocalizations": [
+        "zh_CN",
+        "en"
+      ]
+    }
+  }
+}
